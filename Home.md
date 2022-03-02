@@ -1,6 +1,9 @@
 ## Engineering Exploration Project
-***
-**##Mentor : Sandeep Kudal
+
+
+ **##Mentor : Sandeep Kudal
+
+
 | Name| Address | number | Gmail |Hobbies |Image |
 |---|--- |--- |---|---|---|
 |Kuldeep Arabbi| tq: Mudhol dst: Bagalkot| 8971993301| kuldeeparabbi@gmail.com |riding bike , playing (Kabaddi)|![](https://github.com/F3-EXPLORATION-GROUP/F3/blob/main/IMG_20211123_074146_296.jpg)
