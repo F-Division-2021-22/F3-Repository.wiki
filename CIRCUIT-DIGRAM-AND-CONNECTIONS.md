@@ -1,4 +1,29 @@
-# FINAL CIRCUIT DIGRAM
+
+## CONNECTION OF AUDINO
+
+
+
+
+
+### CONNECTION WITH RELLY
+
+
+
+
+
+
+### CONNECTION WITH DC MOTOR
+
+
+
+
+
+
+
+
+
+
+# # FINAL CIRCUIT DIGRAM
 
 
 
