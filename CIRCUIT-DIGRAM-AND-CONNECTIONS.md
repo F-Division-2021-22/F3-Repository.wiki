@@ -1,6 +1,7 @@
 
 ## CONNECTION OF AUDINO
 
+![WhatsApp Image 2022-03-29 at 8 38 55 AM](https://user-images.githubusercontent.com/97152174/160742128-1328ebcf-02c5-4681-b856-119091a3324f.jpeg)
 
 
 
