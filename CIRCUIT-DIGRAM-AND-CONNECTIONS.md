@@ -2,7 +2,6 @@
 ## CONNECTION OF AUDINO
 
 
-![CIRCUIT](https://user-images.githubusercontent.com/97152174/161106073-171fc8d0-462c-4be6-8b31-ccd46745013a.jpeg)
 
 
 
