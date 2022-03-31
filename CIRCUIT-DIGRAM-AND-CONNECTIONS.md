@@ -1,6 +1,7 @@
 
 ## CONNECTION OF AUDINO
 
+![DIGRAM](https://user-images.githubusercontent.com/97152174/161106492-a791f932-0777-43fb-8f94-75988c027df3.jpeg)
 
 
 
