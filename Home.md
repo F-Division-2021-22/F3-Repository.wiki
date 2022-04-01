@@ -1,7 +1,7 @@
 ## Engineering Exploration Project
 
 
- **##Mentor : Sandeep Kudal
+###  Mentor : Sandeep Kudal
 
 
 | Name| Address | number | Gmail |Hobbies |Image |
